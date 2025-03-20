@@ -1,1 +1,1 @@
-* [Use Cases](https://github.com/starwit/ai-cockpit/wiki)
+* [Use Cases](https://github.com/starwit/ai-cockpit/wiki/Use-Cases)
